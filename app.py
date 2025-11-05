@@ -1,6 +1,7 @@
 import streamlit as st
 import pandas as pd
 
+
 def calculate_fare_stats(df: pd.DataFrame, func: str):
 
     male_fares = df[df['Sex'] == 'male']['Fare']
@@ -14,6 +15,7 @@ def calculate_fare_stats(df: pd.DataFrame, func: str):
         return male_fares.mean(), female_fares.mean()
     else:
         raise ValueError("Некорректное значение параметра func")
+
 
 st.set_page_config(
     page_title="Лабораторная работа 3",
